@@ -6,19 +6,18 @@ from setuptools import find_packages, setup
 VERSION = "0.5.1"
 
 INSTALL_REQUIRES = [
-    "Django>=2.2.9,<3",
-    "bleach==3.1.4",
+    "Django>=4.2,<5",
+    "bleach>=3.1.4,<4",
     "bleach-whitelist>=0.0.10",
     "cryptography>=2.7",
     "django-after-response>=0.2.2",
-    "django-bootstrap4>=0.0.7",
-    "djangorestframework>=3.9.2",
+    "django-bootstrap4>=3.0.1",
+    "djangorestframework>=3.14,<3.16",
     "emoji-data-python==1.1.0",
-    "jsonfield>=2.0.2",
+    "jsonfield>=3.1",
     "markdown2>=2.3.7",
     "python-slugify>=1.2.6",
     "slackclient>=1.3,<2",
-    "statuspageio>=0.0.1",
 ]
 
 # allow setup.py to be run from any path
@@ -38,7 +37,7 @@ setup(
     packages=find_packages(exclude="demo"),
     install_requires=INSTALL_REQUIRES,
     package_dir={"response": "response"},
-    python_requires=">3.6",
+    python_requires=">=3.8,<3.13",
     include_package_data=True,
     license="MIT License",  # example license
     description="A real-time incident response and reporting tool",
@@ -47,13 +46,15 @@ setup(
     classifiers=[
         "Environment :: Web Environment",
         "Framework :: Django",
-        "Framework :: Django :: 2.2",
+        "Framework :: Django :: 4.2",
         "Intended Audience :: Developers",
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
         "Programming Language :: Python",
-        "Programming Language :: Python :: 3.6",
-        "Programming Language :: Python :: 3.7",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
         "Topic :: Internet :: WWW/HTTP",
         "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
     ],
