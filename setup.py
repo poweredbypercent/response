@@ -6,8 +6,8 @@ from setuptools import find_packages, setup
 VERSION = "0.5.1"
 
 INSTALL_REQUIRES = [
-    "Django>=4.2,<5",
-    "bleach>=3.1.4,<4",
+    "Django>=4.2.30,<5",
+    "bleach[css]>=6.4.0,<7",
     "bleach-whitelist>=0.0.10",
     "cryptography>=2.7",
     "django-after-response>=0.2.2",
@@ -37,7 +37,7 @@ setup(
     packages=find_packages(exclude="demo"),
     install_requires=INSTALL_REQUIRES,
     package_dir={"response": "response"},
-    python_requires=">=3.8,<3.13",
+    python_requires=">=3.10,<3.13",
     include_package_data=True,
     license="MIT License",  # example license
     description="A real-time incident response and reporting tool",
@@ -51,10 +51,9 @@ setup(
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
         "Programming Language :: Python",
-        "Programming Language :: Python :: 3.8",
-        "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
         "Topic :: Internet :: WWW/HTTP",
         "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
     ],
