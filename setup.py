@@ -6,7 +6,7 @@ from setuptools import find_packages, setup
 VERSION = "0.5.1"
 
 INSTALL_REQUIRES = [
-    "Django>=4.2.30,<5",
+    "Django>=4.2.30,<6",
     "bleach[css]>=6.4.0,<7",
     "bleach-whitelist>=0.0.10",
     "cryptography>=2.7",
